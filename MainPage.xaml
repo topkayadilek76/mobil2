@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Oyun.MainPage"
+             BackgroundColor="#121212">
+
+    <VerticalStackLayout Spacing="20" Padding="30" VerticalOptions="Center">
+
+        <Label x:Name="StatusLabel" Text="Sıra: X" TextColor="White" FontSize="24" HorizontalOptions="Center" FontAttributes="Bold"/>
+
+        <HorizontalStackLayout Spacing="10" HorizontalOptions="Center">
+            <Label Text="Bilgisayara Karşı" TextColor="White"/>
+            <Switch x:Name="VsComputerSwitch" IsToggled="True" />
+        </HorizontalStackLayout>
+
+        <Grid x:Name="GameGrid" ColumnDefinitions="*,*,*" RowDefinitions="*,*,*" 
+          ColumnSpacing="5" RowSpacing="5" HeightRequest="300" WidthRequest="300">
+
+            <Button Grid.Row="0" Grid.Column="0" Clicked="OnSquareClicked" FontSize="32" BackgroundColor="#1E1E1E" TextColor="White" CornerRadius="10" BorderColor="#333333" BorderWidth="1"/>
+            <Button Grid.Row="0" Grid.Column="1" Clicked="OnSquareClicked" FontSize="32" BackgroundColor="#1E1E1E" TextColor="White" CornerRadius="10" BorderColor="#333333" BorderWidth="1"/>
+            <Button Grid.Row="0" Grid.Column="2" Clicked="OnSquareClicked" FontSize="32" BackgroundColor="#1E1E1E" TextColor="White" CornerRadius="10" BorderColor="#333333" BorderWidth="1"/>
+
+            <Button Grid.Row="1" Grid.Column="0" Clicked="OnSquareClicked" FontSize="32" BackgroundColor="#1E1E1E" TextColor="White" CornerRadius="10" BorderColor="#333333" BorderWidth="1"/>
+            <Button Grid.Row="1" Grid.Column="1" Clicked="OnSquareClicked" FontSize="32" BackgroundColor="#1E1E1E" TextColor="White" CornerRadius="10" BorderColor="#333333" BorderWidth="1"/>
+            <Button Grid.Row="1" Grid.Column="2" Clicked="OnSquareClicked" FontSize="32" BackgroundColor="#1E1E1E" TextColor="White" CornerRadius="10" BorderColor="#333333" BorderWidth="1"/>
+
+            <Button Grid.Row="2" Grid.Column="0" Clicked="OnSquareClicked" FontSize="32" BackgroundColor="#1E1E1E" TextColor="White" CornerRadius="10" BorderColor="#333333" BorderWidth="1"/>
+            <Button Grid.Row="2" Grid.Column="1" Clicked="OnSquareClicked" FontSize="32" BackgroundColor="#1E1E1E" TextColor="White" CornerRadius="10" BorderColor="#333333" BorderWidth="1"/>
+            <Button Grid.Row="2" Grid.Column="2" Clicked="OnSquareClicked" FontSize="32" BackgroundColor="#1E1E1E" TextColor="White" CornerRadius="10" BorderColor="#333333" BorderWidth="1"/>
+        </Grid>
+
+        <Button Text="Yeniden Başlat" Clicked="OnResetClicked" Margin="0,20,0,0" BackgroundColor="DarkSlateBlue" TextColor="White"/>
+
+    </VerticalStackLayout>
+</ContentPage>

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Oyun", "Oyun.csproj", "{75E77C64-1F8E-4BDB-A2D7-93B288CCEF9F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{75E77C64-1F8E-4BDB-A2D7-93B288CCEF9F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75E77C64-1F8E-4BDB-A2D7-93B288CCEF9F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75E77C64-1F8E-4BDB-A2D7-93B288CCEF9F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75E77C64-1F8E-4BDB-A2D7-93B288CCEF9F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {570B9AF0-1ED6-4E6D-89E3-4AAE2840DC6F}
+	EndGlobalSection
+EndGlobal
